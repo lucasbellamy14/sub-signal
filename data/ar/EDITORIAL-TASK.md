@@ -2,8 +2,7 @@
 
 Two engines can run `.claude/skills/weekly-ar/SKILL.md`. Either way the run
 pushes a `claude/ar-<week>` branch and `.github/workflows/ar-editorial.yml`
-opens the pull request and posts the report on the week's issue; the Tuesday
-watchdog (`ar-watchdog.yml`) flags a missed week.
+opens the pull request and posts the report on the week's issue.
 
 ## Engine in use: Desktop scheduled task (Claude app on Lucas's Mac)
 
@@ -11,8 +10,7 @@ Created from this session with the app's scheduled-tasks tool; it appears
 under **Scheduled** in the Claude app's sidebar. Monday 09:07 local time,
 in auto permission mode, in the local checkout at
 `/Users/lucasbellamy/Desktop/CLAUDE MISC/sub-signal`. It runs while the app
-is open; if the app is closed at the time it runs on the next launch, and the
-watchdog says so on Tuesday if nothing arrived. No GitHub login is needed:
+is open; if the app is closed at the time it runs on the next launch. No GitHub login is needed:
 pushes use the Mac's SSH key, and the workflow does the rest.
 
 ### Desktop task prompt (current wording; paste into the task in the Claude app → Scheduled → "Sub Signal weekly A&R editorial" → edit)
